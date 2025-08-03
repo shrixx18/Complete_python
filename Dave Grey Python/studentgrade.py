@@ -1,0 +1,6 @@
+stdName = str(input("Enter your name : "))
+math = int(input("Enter Maths marks : "))
+Eng = int(input("Enter English marks : "))
+Sci = int(input("Enter Science marks : "))
+Comp = int(input("Enter Computer marks : "))
+Social = int(input("Enter Social marks : "))
